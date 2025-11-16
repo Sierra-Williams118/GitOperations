@@ -1,1 +1,1 @@
-This file was created to fix a major bug. 
+This file was created to fix a major bug
